@@ -267,4 +267,4 @@ while True:
 4. **Signed Test Authorization template + SOP + kill-switch workflow** (legal + operational).
 5. **Sample portal scaffold** (FastAPI backend + Celery + simple React UI) — skeleton code.
 
-Tell me which one to start with and I’ll produce it ready-to-use.
+
